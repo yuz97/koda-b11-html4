@@ -13,4 +13,4 @@ Tabel dibagi ke dalam grid 6 kolom dan 5 baris dengan pembagian area sebagai ber
 - Aside (rowspan="2" colspan="2"): Bilah samping (sidebar) di sisi kanan yang menggabungkan 2 baris dan 2 kolom (sejajar dengan section dan article).
 - Footer (colspan="6"): Bagian penutup di baris paling bawah yang membentang penuh (6 kolom).
 
-![section](section.png)
+![section](layout.png)
